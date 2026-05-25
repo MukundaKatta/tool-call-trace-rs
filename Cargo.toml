@@ -1,0 +1,13 @@
+[package]
+name = "tool-call-trace"
+version = "0.1.0"
+edition = "2021"
+description = "Record and replay tool call traces for LLM agents"
+license = "MIT"
+repository = "https://github.com/MukundaKatta/tool-call-trace-rs"
+keywords = ["llm", "agent", "trace", "tool", "replay"]
+categories = ["development-tools"]
+exclude = ["target/*", ".github/*", "*.log"]
+
+[dependencies]
+serde_json = "1"
